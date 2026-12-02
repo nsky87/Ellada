@@ -1,3 +1,10 @@
+import { MdEmail } from "react-icons/md";
+import {
+  FaTelegramPlane,
+  FaWhatsapp,
+  FaInstagram
+} from "react-icons/fa";
+
 export default function Footer() {
   return (
     <footer className="footer-border mt-20 border-t py-16">
@@ -7,8 +14,7 @@ export default function Footer() {
         <div>
           <p className="footer-brand mb-6">Ellada Studio</p>
           <p className="text-muted max-w-sm text-sm leading-relaxed">
-            Modern websites and digital experiences for small businesses,
-            creative brands and long-term projects.
+            Modern website design and web development for small businesses, creative brands and growing companies. We build responsive business websites, landing pages and custom web applications using WordPress, React and Next.js — with a focus on performance, usability, SEO-friendly structure and long-term growth.
           </p>
         </div>
 
@@ -17,23 +23,36 @@ export default function Footer() {
           <h3 className="footer-heading mb-5">Navigation</h3>
           <div className="flex flex-col gap-3 text-sm">
             <a href="#services" className="footer-link">Services</a>
-            <a href="#work" className="footer-link">Work</a>
+            <a href="#work" className="footer-link">Portfolio</a>
+            <a href="#about" className="footer-link">About</a>
             <a href="#contact" className="footer-link">Contact</a>
           </div>
         </div>
 
+
         {/* CONTACTS */}
         <div>
-          <h3 className="footer-heading mb-5">Contact us:</h3>
+          <h3 className="footer-heading mb-5">Contacts:</h3>
+
           <div className="flex flex-col gap-3 text-sm">
-            <a href="mailto:hello@ellada.studio" className="footer-link">
+            <a href="mailto:hello@ellada.studio" className="footer-link flex items-center gap-3">
+              <MdEmail className="footer-brand" size={17} />
               hello@ellada.studio
             </a>
-            <a href="https://t.me/+380999391627" target="_blank" rel="noopener noreferrer" aria-label="Contact us on Telegram" className="footer-link">
+
+            <a href="https://t.me/+380999391627" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram" className="footer-link flex items-center gap-3">
+              <FaTelegramPlane className="footer-brand" size={17} />
               Telegram
             </a>
-            <a href="https://wa.me/380999391627" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp" className="footer-link">
+
+            <a href="https://wa.me/380999391627" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp" className="footer-link flex items-center gap-3">
+              <FaWhatsapp className="footer-brand" size={17} />
               WhatsApp
+            </a>
+
+            <a href="https://www.instagram.com/sky.nat" target="_blank" rel="noopener noreferrer" aria-label="Написать в Instagram" className="footer-link flex items-center gap-3">
+              <FaInstagram className="footer-brand" size={17} />
+              Instagram
             </a>
           </div>
         </div>

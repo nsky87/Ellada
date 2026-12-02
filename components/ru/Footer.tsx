@@ -1,3 +1,5 @@
+import { Mail, Send, MessageCircle, Camera } from "lucide-react";
+
 export default function Footer() {
   return (
     <footer className="footer-border mt-20 border-t py-16">
@@ -7,8 +9,7 @@ export default function Footer() {
         <div>
           <p className="footer-brand mb-6">Ellada Studio</p>
           <p className="text-muted max-w-sm text-sm leading-relaxed">
-            Делаем сайты для малого бизнеса и личных брендов —
-            с характером, атмосферой и прицелом на результат.
+            Разработка и создание современных сайтов для малого бизнеса, творческих проектов и компаний. Создаём адаптивные сайты, лендинги и веб-приложения на WordPress, React и Next.js. Уделяем внимание скорости загрузки, удобству использования, SEO-оптимизации и дальнейшему развитию проектов.
           </p>
         </div>
 
@@ -17,7 +18,8 @@ export default function Footer() {
           <h3 className="footer-heading mb-5">Меню</h3>
           <div className="flex flex-col gap-3 text-sm">
             <a href="#services" className="footer-link">Услуги</a>
-            <a href="#work" className="footer-link">Работы</a>
+            <a href="#work" className="footer-link">Портфолио</a>
+            <a href="#about" className="footer-link">О нас</a>
             <a href="#contact" className="footer-link">Контакты</a>
           </div>
         </div>
@@ -25,17 +27,50 @@ export default function Footer() {
         {/* CONTACTS */}
         <div>
           <h3 className="footer-heading mb-5">Контакты:</h3>
+          
           <div className="flex flex-col gap-3 text-sm">
-            <a href="mailto:hello@ellada.studio" className="footer-link">
+            <a
+              href="mailto:hello@ellada.studio"
+              className="footer-link flex items-center gap-3"
+            >
+              <Mail className="footer-brand" size={16} />
               hello@ellada.studio
             </a>
-            <a href="https://t.me/+380999391627" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram" className="footer-link">
+
+            <a
+              href="https://t.me/+380999391627"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Написать в Telegram"
+              className="footer-link flex items-center gap-3"
+            >
+              <Send className="footer-brand" size={16} />
               Telegram
             </a>
-            <a href="https://wa.me/380999391627" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp" className="footer-link">
+
+            <a
+              href="https://wa.me/380999391627"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Написать в WhatsApp"
+              className="footer-link flex items-center gap-3"
+            >
+              <MessageCircle className="footer-brand" size={16} />
               WhatsApp
             </a>
+
+            <a
+              href="https://www.instagram.com/sky.nat"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Написать в Instagram"
+              className="footer-link flex items-center gap-3"
+            >
+            <Camera className="footer-brand" size={16} />
+              Instagram
+            </a>
           </div>
+
         </div>
 
       </div>

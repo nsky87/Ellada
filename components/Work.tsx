@@ -4,6 +4,15 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Nomad: Nonogram Adventure",
+    category: "Mobile Games / Puzzle Games",
+    result: "Android Mobile Game Development",
+    tags: ["Android", "React Native", "Expo", "Game Development", "UI/UX"],
+    url:"https://play.google.com/store/apps/details?id=com.nsky87.nomad",
+    description: "A travel-themed nonogram puzzle game. Players explore countries, solve logic puzzles, collect unique postage stamps and discover the world through engaging game levels.",
+    image: "/images/portfolio/nomad.jpg",
+  },
+  {
     title: "Taurus Strategy",
     category: "Business Consulting / International Services",
     result: "Corporate website redesign",
@@ -19,6 +28,15 @@ const projects = [
     url: "https://areus.hurteks.pl",
     description: "Corporate site for a manufacturing company — clear, structured, multilingual. Serious business, serious design.",
     image: "/images/portfolio/areus.jpg",
+  },
+  {
+    title: "ZemicRussia",
+    category: "Industrial Solutions / Corporate Website",
+    result: "Industrial corporate website",
+    tags: ["Design", "WordPress"],
+    url: "https://zem.hurteks.pl",
+    description: "Industrial site with clean structure and no fluff. Technical services presented simply and professionally.",
+    image: "/images/portfolio/zemic.jpg",
   },
   {
     title: "HD Design",
@@ -62,13 +80,13 @@ const projects = [
     image: "/images/portfolio/tauruslg-com.png",
   },
   {
-    title: "ZemicRussia",
-    category: "Industrial Solutions / Corporate Website",
-    result: "Industrial corporate website",
-    tags: ["Design", "WordPress"],
-    url: "https://zem.hurteks.pl",
-    description: "Industrial site with clean structure and no fluff. Technical services presented simply and professionally.",
-    image: "/images/portfolio/zemic.jpg",
+    title: "Dreamora",
+    category: "Mobile Apps / Dream Interpretation",
+    result: "Android Dream Interpretation App Development",
+    tags: ["Android", "React Native", "Expo", "UI/UX", "App Development"],
+    url: "https://play.google.com/store/apps/details?id=com.dreamora.meanings",
+    description: "A mobile dream dictionary designed to help users explore the meanings of their dreams. Users can search for symbols and dream imagery, discover possible interpretations and browse an intuitive collection of dream meanings.",
+    image: "/images/portfolio/dreamora.jpg",
   },
 ];
 

@@ -4,6 +4,14 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Nomad: Nonogram Adventure",
+    category: "Мобильные игры / Головоломки",
+    result: "Разработка мобильной игры для Android",
+    tags: ["Android", "React Native", "Expo", "Game Development", "UI/UX"],
+    description: "Мобильная головоломка в жанре нонограммы с тематикой путешествий. Игроки открывают страны, решают логические задачи, собирают коллекционные марки и исследуют мир через игровые уровни.",
+    image: "/images/portfolio/nomad.jpg",
+  },
+  {
     title: "Taurus Strategy",
     category: "Бизнес-консалтинг / Международные услуги",
     result: "Редизайн корпоративного сайта",
@@ -19,6 +27,15 @@ const projects = [
     url: "https://areus.hurteks.pl",
     description: "Корпоративный сайт для производственной компании — чёткий, структурированный, на нескольких языках.",
     image: "/images/portfolio/areus.jpg",
+  },
+  {
+    title: "ZemicRussia",
+    category: "Промышленные решения / Корпоративный сайт",
+    result: "Корпоративный промышленный сайт",
+    tags: ["Дизайн", "WordPress"],
+    url: "https://zem.hurteks.pl",
+    description: "Промышленный сайт без лишнего. Технические услуги — просто и профессионально.",
+    image: "/images/portfolio/zemic.jpg",
   },
   {
     title: "HD Design",
@@ -62,13 +79,13 @@ const projects = [
     image: "/images/portfolio/tauruslg-com.png",
   },
   {
-    title: "ZemicRussia",
-    category: "Промышленные решения / Корпоративный сайт",
-    result: "Корпоративный промышленный сайт",
-    tags: ["Дизайн", "WordPress"],
-    url: "https://zem.hurteks.pl",
-    description: "Промышленный сайт без лишнего. Технические услуги — просто и профессионально.",
-    image: "/images/portfolio/zemic.jpg",
+    title: "Dreamora",
+    category: "Мобильные приложения / Сонники",
+    result: "Разработка Android-приложения для толкования снов",
+    tags: ["Android", "React Native", "Expo", "UI/UX", "App Development"],
+    url: "https://play.google.com/store/apps/details?id=com.dreamora.meanings",
+    description: "Мобильный сонник для поиска и толкования значений сновидений. Пользователи могут находить символы и образы из своих снов, изучать их возможные значения и пользоваться удобным каталогом толкований.",
+    image: "/images/portfolio/dreamora.jpg",
   },
 ];
 
