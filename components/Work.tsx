@@ -34,7 +34,7 @@ const projects = [
     category: "Industrial Solutions / Corporate Website",
     result: "Industrial corporate website",
     tags: ["Design", "WordPress"],
-    url: "https://zem.hurteks.pl",
+    url: "https://zemicrussia.ru",
     description: "Industrial site with clean structure and no fluff. Technical services presented simply and professionally.",
     image: "/images/portfolio/zemic.jpg",
   },
